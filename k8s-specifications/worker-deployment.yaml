@@ -4,6 +4,7 @@ metadata:
   labels:
     app: worker
   name: worker
+  namespace: example-voting-app
 spec:
   replicas: 1
   selector:

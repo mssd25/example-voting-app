@@ -1,0 +1,20 @@
+# apiVersion: v1
+# kind: ResourceQuota
+# metadata:
+#   name: compute
+#   namespace: example-voting-app
+# spec:
+#   hard:
+#     requests.cpu: 12
+#     limits.cpu: 24
+#     requests.memory: 3Gi
+#     limits.memory: 6Gi
+---
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: objects
+  namespace: example-voting-app
+spec:
+  hard:
+    pods: 6
